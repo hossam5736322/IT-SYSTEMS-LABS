@@ -1,0 +1,7 @@
+# IT Systems & Networking Labs
+
+Hands-on lab projects I built to practice IT help desk and SOC skills. Each folder has a README (goal, tools, steps, results, problems and lessons), screenshots, and a short video walkthrough.
+
+Projects: Active Directory and GPO, DHCP and DNS, company network in Packet Tracer (VLANs, OSPF, NAT, ACL), Wireshark traffic analysis, Linux server (users, permissions, SSH, Apache, cron), break-fix tickets, and security notes (phishing, SIEM, MITRE ATT&CK, OSINT, vulnerability scanning).
+
+Note: these are lab projects in a home environment, not production work.
